@@ -6,6 +6,8 @@ I'm a student in Lahore, Pakistan, and most of what I build starts with a questi
 
 **[Wattlas](https://wattlas.org)** is a browser-based model of Pakistan's national electricity grid, built from NTDC planning documents. It's endorsed by NEPRA, the national power regulator, and has been used by more than 46,000 people. Its companion tool, Bijli Baba, helps households work out how to lower their electricity bills, and it brings in most of the traffic.
 
+**[Shedwatch](https://github.com/sherazhassan7/shedwatch)** is a network of 14 hand-built power-quality loggers on six Lahore distribution feeders. Each one records when the electricity actually went off and compares it with the posted load-shedding schedule. Between December 2024 and June 2026 the loggers recorded 483 interruptions and 1,106 voltage sags, and actual outage time ran 34% above what was scheduled (1,217 h against 906 h). The board, firmware, analysis code and field data are all open.
+
 **[Rehnuma](https://www.rehnuma.study)** is an Urdu-English AI tutor now running in 11 government schools in Punjab, in partnership with Noon Academy. It explains lessons through analogies drawn from village life in Punjab.
 
 **[Roshni](https://github.com/sherazhassan7/roshni)** explains BISP and government benefit messages in plain Urdu, reads them aloud, and flags the ones that look like scams.
